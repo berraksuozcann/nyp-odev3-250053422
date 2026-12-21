@@ -25,3 +25,14 @@ Toros Efsaneleri, Java programlama dili kullanılarak geliştirilen nesne yönel
 1. Projeyi bilgisayarınıza indirin.
 2. IntelliJ IDEA ile açın.
 3. `toros.Main` sınıfını çalıştırın.
+ ## Proje Yapısı
+
+Tüm Java kaynak kodları `src/toros` paketi içerisinde bulunmaktadır.
+
+## Nesne Yönelimli Programlama
+
+Projede kalıtım, kapsülleme, metot ezme (override), yapıcı metotlar ve nesneler kullanılmıştır.
+
+## Çalıştırma
+
+IntelliJ IDEA üzerinden proje açılır ve `toros.Main` sınıfı çalıştırılır.
